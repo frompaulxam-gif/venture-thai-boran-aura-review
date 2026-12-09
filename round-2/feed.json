@@ -1,0 +1,156 @@
+{
+ "title": "Thai Boran",
+ "subtitle": "Aura \u00b7 Round 2",
+ "ratio": "0.5625",
+ "playbackRate": 1,
+ "groups": {
+  "shortlist": "Shortlist",
+  "handover": "Paper handover"
+ },
+ "order": [
+  "shortlist",
+  "handover"
+ ],
+ "items": [
+  {
+   "id": "r2-021",
+   "group": "shortlist",
+   "kind": "video",
+   "audio": true,
+   "w": 1080,
+   "h": 1920,
+   "dur": 7.37,
+   "short": "21",
+   "title": "Take 021",
+   "meta": [
+    "From camera start"
+   ]
+  },
+  {
+   "id": "r2-023",
+   "group": "shortlist",
+   "kind": "video",
+   "audio": true,
+   "w": 1080,
+   "h": 1920,
+   "dur": 7.81,
+   "short": "23",
+   "title": "Take 023",
+   "meta": [
+    "0.43s earlier"
+   ]
+  },
+  {
+   "id": "r2-024",
+   "group": "shortlist",
+   "kind": "video",
+   "audio": true,
+   "w": 1080,
+   "h": 1920,
+   "dur": 7.92,
+   "short": "24",
+   "title": "Take 024",
+   "meta": [
+    "0.55s earlier"
+   ]
+  },
+  {
+   "id": "r2-025",
+   "group": "shortlist",
+   "kind": "video",
+   "audio": true,
+   "w": 1080,
+   "h": 1920,
+   "dur": 7.67,
+   "short": "25",
+   "title": "Take 025",
+   "meta": [
+    "0.30s earlier"
+   ]
+  },
+  {
+   "id": "r2-027",
+   "group": "shortlist",
+   "kind": "video",
+   "audio": true,
+   "w": 1080,
+   "h": 1920,
+   "dur": 7.37,
+   "short": "27",
+   "title": "Take 027",
+   "meta": [
+    "From camera start"
+   ]
+  },
+  {
+   "id": "r2-029",
+   "group": "shortlist",
+   "kind": "video",
+   "audio": true,
+   "w": 1080,
+   "h": 1920,
+   "dur": 7.86,
+   "short": "29",
+   "title": "Take 029",
+   "meta": [
+    "0.48s earlier"
+   ]
+  },
+  {
+   "id": "r2-030",
+   "group": "shortlist",
+   "kind": "video",
+   "audio": true,
+   "w": 1080,
+   "h": 1920,
+   "dur": 7.74,
+   "short": "30",
+   "title": "Take 030",
+   "meta": [
+    "0.37s earlier"
+   ]
+  },
+  {
+   "id": "r2-030-a",
+   "group": "handover",
+   "kind": "video",
+   "audio": true,
+   "w": 1080,
+   "h": 1920,
+   "dur": 7.12,
+   "short": "A",
+   "title": "Take 030 \u00b7 A",
+   "meta": [
+    "Paper handover \u00b7 0.57s"
+   ]
+  },
+  {
+   "id": "r2-030-b",
+   "group": "handover",
+   "kind": "video",
+   "audio": true,
+   "w": 1080,
+   "h": 1920,
+   "dur": 7.51,
+   "short": "B",
+   "title": "Take 030 \u00b7 B",
+   "meta": [
+    "Paper handover \u00b7 0.95s"
+   ]
+  },
+  {
+   "id": "r2-030-c",
+   "group": "handover",
+   "kind": "video",
+   "audio": true,
+   "w": 1080,
+   "h": 1920,
+   "dur": 8.06,
+   "short": "C",
+   "title": "Take 030 \u00b7 C",
+   "meta": [
+    "Paper handover \u00b7 1.50s"
+   ]
+  }
+ ]
+}
