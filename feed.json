@@ -1,0 +1,178 @@
+{
+ "title": "Thai Boran",
+ "subtitle": "Aura edits",
+ "ratio": "0.5625",
+ "groups": {
+  "aura": "Aura edits"
+ },
+ "order": [
+  "aura"
+ ],
+ "items": [
+  {
+   "title": "Take 012",
+   "short": "12",
+   "id": "take-012",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 013",
+   "short": "13",
+   "id": "take-013",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 014",
+   "short": "14",
+   "id": "take-014",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 015",
+   "short": "15",
+   "id": "take-015",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 020",
+   "short": "20",
+   "id": "take-020",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 021",
+   "short": "21",
+   "id": "take-021",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 022",
+   "short": "22",
+   "id": "take-022",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 023",
+   "short": "23",
+   "id": "take-023",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 024",
+   "short": "24",
+   "id": "take-024",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 025",
+   "short": "25",
+   "id": "take-025",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 026",
+   "short": "26",
+   "id": "take-026",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 027",
+   "short": "27",
+   "id": "take-027",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 028",
+   "short": "28",
+   "id": "take-028",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 029",
+   "short": "29",
+   "id": "take-029",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Take 030",
+   "short": "30",
+   "id": "take-030",
+   "group": "aura",
+   "kind": "video",
+   "dur": 8.36,
+   "audio": true,
+   "w": 1080,
+   "h": 1920
+  }
+ ]
+}
